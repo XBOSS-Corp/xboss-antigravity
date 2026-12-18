@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "xboss",
+  "displayName": "엑스보스 (XBOSS)",
+  "version": "1.0.0",
+  "description": "엑스보스(XBOSS)로 사업자등록번호의 휴폐업 상태, 건강보험 EDI 공지와 나라장터 제재 내역을 조회합니다. 홈택스 전자세금계산서와 은행 입금 대조, 4대보험 고지, 공공입찰과 광고 성과 분석에 필요한 자료와 연결 조건도 안내합니다.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "건강보험 EDI 공지 첫 페이지에서 최근 세 건의 날짜와 제목을 알려줘",
+    "엑스보스 공식 예제 번호 1248100998의 사업 상태를 한 번 조회해 줘",
+    "홈택스 전자세금계산서와 은행 입금을 대조하려면 어떤 자료가 필요해?"
+  ],
+  "author": {
+    "name": "XBOSS",
+    "url": "https://xboss.biz"
+  },
+  "homepage": "https://github.com/XBOSS-Corp/xboss-antigravity#readme",
+  "repository": "https://github.com/XBOSS-Corp/xboss-antigravity",
+  "license": "MIT",
+  "keywords": [
+    "엑스보스",
+    "XBOSS",
+    "사업자등록번호",
+    "휴폐업",
+    "건강보험 EDI",
+    "나라장터",
+    "공공데이터"
+  ]
+}

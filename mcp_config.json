@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "public": {
+      "serverUrl": "https://api.xdata.kr/mcp",
+      "enabledTools": [
+        "nhis_edi__public__notices__list",
+        "nhis_edi__public__resources__list",
+        "opendata__nts__status",
+        "opendata__g2b__sanction",
+        "opendata__fsc__corp_outline",
+        "opendata__fsc__financials",
+        "opendata__ftc__mail_order",
+        "opendata__nps__workplace",
+        "opendata__comwel__workplace"
+      ]
+    }
+  }
+}
