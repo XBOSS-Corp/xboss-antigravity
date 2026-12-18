@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "xboss",
   "displayName": "엑스보스 (XBOSS)",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "엑스보스(XBOSS)로 사업자등록번호의 휴폐업 상태, 건강보험 EDI 공지와 나라장터 제재 내역을 조회합니다. 홈택스 전자세금계산서와 은행 입금 대조, 4대보험 고지, 공공입찰과 광고 성과 분석에 필요한 자료와 연결 조건도 안내합니다.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
